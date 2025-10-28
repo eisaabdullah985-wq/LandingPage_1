@@ -1,0 +1,548 @@
+
+@media (max-width: 1200px) {
+    .content {
+        max-width: 1000px;
+        padding: 0 2rem;
+    }
+    
+    .ficontent {
+        width: 100%;
+        gap: 3rem;
+    }
+    
+    .sicontent {
+        width: 100%;
+        padding: 0 2rem;
+    }
+    
+    .th3box {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        gap: 1.5rem;
+    }
+    
+    .imgsec {
+        margin-bottom: 1.5rem;
+    }
+    
+    .fimg {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        gap: 1.5rem;
+    }
+    
+    .fimg div {
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .content {
+        max-width: 900px;
+        padding: 0 1.5rem;
+    }
+    
+    .fcontent {
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 0;
+    }
+    
+    .para {
+        width: 100% !important;
+        height: auto !important;
+        margin-top: 2rem !important;
+        margin-bottom: 3rem;
+    }
+    
+    .para h1 {
+        font-size: 3rem !important;
+    }
+    
+    .perimg {
+        width: 100% !important;
+        height: auto !important;
+        max-width: 500px;
+    }
+    
+
+    
+    .semicirc {
+        width: 350px !important;
+        height: 175px !important;
+    }
+    
+    .award, .star, .explore {
+        transform: scale(0.9);
+    }
+    
+    .fbot {
+        width: 90% !important;
+        height: auto !important;
+        padding: 2rem;
+        flex-wrap: wrap;
+    }
+    
+    .fbot > div {
+        flex: 1 1 45%;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+    
+    .fbot button {
+        flex: 1 1 100%;
+        margin-top: 1rem;
+    }
+    
+    .box {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        gap: 1.5rem;
+    }
+    
+    .box div {
+        margin-bottom: 1.5rem;
+        flex: 1 1 calc(50% - 1rem);
+        min-width: 300px;
+    }
+    
+    .si_img_box {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        gap: 1.5rem;
+    }
+    
+    .si_img_box div {
+        margin-bottom: 1.5rem;
+        flex: 1 1 calc(50% - 1rem);
+        min-width: 250px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .content {
+        padding: 0 1rem;
+    }
+    
+    .top {
+        flex-direction: column !important;
+        height: auto !important;
+        padding: 1rem !important;
+        gap: 1rem;
+    }
+
+    .links_container ul {
+        flex-wrap: wrap !important;
+        gap: 1rem !important;
+        justify-content: center;
+    }
+
+    .para h1 {
+        font-size: 2.5rem !important;
+    }
+
+    .para p {
+        font-size: 1.1rem !important;
+    }
+
+    .perimg {
+        max-width: 400px;
+    }
+
+
+
+    .semicirc {
+        width: 280px !important;
+        height: 140px !important;
+    }
+
+    .award, .star, .explore {
+        transform: auto;
+    }
+
+    .fbot {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .fbot > div {
+        flex: 1 1 100%;
+        margin-bottom: 1.5rem;
+    }
+
+    .spage {
+        height: auto !important;
+        margin-top: 3rem !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .scontent {
+        height: auto !important;
+    }
+
+    .sectop {
+        display: none;
+    }
+
+    .sh2 {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .sh2 h1 {
+        font-size: 2rem !important;
+    }
+
+    .box {
+        flex-direction: column !important;
+        height: auto !important;
+    }
+
+    .box div {
+        width: 100% !important;
+        max-width: 400px;
+        height: auto !important;
+        margin: 0 auto 1.5rem;
+    }
+
+  
+    .tpage {
+        height: auto !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .tcontent {
+        height: auto !important;
+    }
+
+    .th3 {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .th3 h1 {
+        font-size: 2rem !important;
+    }
+
+    .th3box {
+        flex-direction: column !important;
+        height: auto !important;
+    }
+
+    .imgsec {
+        width: 100% !important;
+        max-width: 300px;
+        height: auto !important;
+        margin: 0 auto 1.5rem;
+    }
+
+    .fpage {
+        height: auto !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .fcontent {
+        height: auto !important;
+    }
+
+    .ftop {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .ftop h1 {
+        font-size: 2rem !important;
+    }
+
+    .rl_butt {
+        margin: 1rem auto !important;
+        justify-content: center !important;
+    }
+
+    .fimg {
+        flex-direction: column !important;
+        height: auto !important;
+    }
+
+    .fimg div {
+        width: 100% !important;
+        max-width: 350px;
+        height: auto !important;
+        margin: 0 auto 1.5rem;
+    }
+
+    .fipage {
+        height: auto !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .fipage img {
+        display: none;
+    }
+
+    .ficontent {
+        width: 100% !important;
+        height: auto !important;
+        flex-direction: column;
+    }
+
+    .fi_con_1 {
+        width: 100% !important;
+        height: auto !important;
+        text-align: center;
+    }
+
+    .con_main {
+        font-size: 2rem !important;
+    }
+
+    .fi_con_1 div {
+        margin: 0 auto !important;
+    }
+
+    .fi_con_2 {
+        width: 100% !important;
+        height: auto !important;
+        position: relative;
+    }
+
+    .second_review{
+        display: none;
+    }
+
+    .profile {
+        position: relative !important;
+        margin: 0 auto 1rem !important;
+        display: block;
+    }
+
+    .topcont {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        top: 0 !important;
+        left: 0 !important;
+    }
+
+    .second_review {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        bottom: 0 !important;
+        right: 0 !important;
+    }
+
+    .sipage {
+        height: auto !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .sicontent {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .sitop {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .sitop p {
+        font-size: 2rem !important;
+    }
+
+    .si_img_box {
+        flex-direction: column !important;
+        height: auto !important;
+    }
+
+    .si_img_box div {
+        width: 100% !important;
+        max-width: 300px;
+        height: auto !important;
+        margin: 0 auto 1.5rem;
+    }
+
+    .sepage {
+        height: auto !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .secont {
+        height: auto !important;
+        padding: 2rem 1rem !important;
+        margin: 0 !important;
+    }
+
+    .setop {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 auto 2rem !important;
+    }
+
+    .setop p {
+        font-size: 1.75rem !important;
+    }
+
+    .topright, .bottleft {
+        display: none;
+    }
+
+    .sebar {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        flex-direction: column;
+        padding: 1rem !important;
+    }
+
+    .sebar input {
+        width: 100% !important;
+        text-align: center;
+    }
+
+    .sebar button {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .semid {
+        flex-direction: column !important;
+        height: auto !important;
+        margin-top: 2rem !important;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .leftcon {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .leftcon h4 {
+        justify-content: center;
+    }
+
+    .leftcon div {
+        margin: 0 auto !important;
+        justify-content: center !important;
+    }
+
+    .rightcon {
+        width: 100% !important;
+        height: auto !important;
+        justify-content: center !important;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .rightcon div {
+        width: auto !important;
+        min-width: 140px;
+        text-align: center;
+    }
+
+    .bottom {
+        flex-direction: column;
+        height: auto !important;
+        gap: 1rem;
+        text-align: center;
+        padding: 1rem !important;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .para h1 {
+        font-size: 2rem !important;
+    }
+
+    .perimg img:not(.ftopplane) {
+        width: 250px !important;
+        height: 270px !important;
+    }
+
+    .semicirc {
+        width: 250px !important;
+        height: 125px !important;
+    }
+
+    .award, .star, .explore {
+        transform: scale(0.7);
+    }
+
+    .ftopplane {
+        display: none;
+    }
+
+    .sh2 h1, .th3 h1, .ftop h1, .sitop p {
+        font-size: 1.75rem !important;
+    }
+
+    .con_main {
+        font-size: 1.75rem !important;
+    }
+
+    .second_review{
+        display: none;
+    }
+
+    .setop p {
+        font-size: 1.5rem !important;
+    }
+
+    .box div, .imgsec, .fimg div, .si_img_box div {
+        max-width: 100% !important;
+    }
+
+
+    .btn1, .btn2 {
+        padding: 0.8rem 1.5rem !important;
+        min-height: 44px;
+    }
+
+    .para button {
+        padding: 1rem 2rem !important;
+        min-height: 50px;
+    }
+
+    .links_container ul {
+        flex-direction: column;
+        gap: 0.5rem !important;
+    }
+
+    .link {
+        padding: 0.75rem !important;
+    }
+    
+    .award, .star, .explore {
+        display: none;
+    }
+}
+
+@media print {
+    .btn, .rl_butt, .th3bot, .si_bott,
+    .ftopplane, .award, .star, .explore,
+    .topright, .bottleft {
+        display: none !important;
+    }
+
+    * {
+        color: black !important;
+        background: white !important;
+    }
+
+    .fcontent, .spage, .tpage, .fpage, .fipage, .sipage {
+        padding: 1rem 0 !important;
+    }
+
+    .fbot, .box div, .imgsec, .fimg div, .si_img_box div {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+}
